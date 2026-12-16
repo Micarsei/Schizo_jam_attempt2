@@ -1,0 +1,4 @@
+[3852:40672:1216/221524.096:ERROR:chrome\installer\util\google_update_settings.cc:265] Failed opening key Software\Chromium to set usagestats; result: 5
+[3852:3092:1216/221524.169:WARNING:chrome\browser\signin\account_consistency_mode_manager.cc:74] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[6212:36232:1216/221825.658:ERROR:services\on_device_model\ml\gpu_blocklist.cc:118] Unable to get gpu adapter
+[6212:49196:1216/221825.669:ERROR:services\on_device_model\ml\gpu_blocklist.cc:118] Unable to get gpu adapter
