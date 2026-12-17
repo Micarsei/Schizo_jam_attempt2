@@ -577,11 +577,14 @@
 /game/firstperson/blueprints/gamerelevant/bp_crazyguy
 /game/firstperson/blueprints/gamerelevant/bp_mainenemy
 /game/firstperson/blueprints/gamerelevant/bp_shadowmonsterclasspawn
+/game/firstperson/blueprints/gamerelevant/breathing
 /game/firstperson/blueprints/gamerelevant/e_movementstate
 /game/firstperson/blueprints/gamerelevant/freesound_community-creepy-whispering-6690_cue
+/game/firstperson/blueprints/gamerelevant/freesound_community-heavy-breathing-14431
 /game/firstperson/blueprints/gamerelevant/menus/bp_mainmenu
 /game/firstperson/blueprints/gamerelevant/menus/lvl_mainmenu
 /game/firstperson/blueprints/gamerelevant/menus/menugamemode
+/game/firstperson/blueprints/gamerelevant/menus/titlescreen
 /game/firstperson/blueprints/gamerelevant/monsterimages/baseimages/eyes
 /game/firstperson/blueprints/gamerelevant/monsterimages/baseimages/face1
 /game/firstperson/blueprints/gamerelevant/monsterimages/baseimages/face2
@@ -626,6 +629,7 @@
 /game/levelprototyping/meshes/sm_quartercylinder
 /game/levelprototyping/meshes/sm_ramp
 /game/levelprototyping/textures/t_gridchecker_a
+/game/lvl_newmenu
 /game/mesh/bricks
 /game/mesh/corner_wall
 /game/mesh/desk1
