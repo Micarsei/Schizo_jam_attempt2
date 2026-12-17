@@ -1,0 +1,9 @@
+[CookSettings]
+Version=21F52B9EDD4D456AB1AF381CA172BD28
+LegacyBuildDependencies=false
+DependencyTrackingEnabled=true
+CookIncrementalVersion=2A76BC743FBC4203BDDC20FFA01DE846
+ProjectCookIncrementalVersion=00000000000000000000000000000000
+CookMode=CookByTheBook
+DLCName=
+

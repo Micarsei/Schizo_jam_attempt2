@@ -1,4 +1,51 @@
-[3852:40672:1216/221524.096:ERROR:chrome\installer\util\google_update_settings.cc:265] Failed opening key Software\Chromium to set usagestats; result: 5
-[3852:3092:1216/221524.169:WARNING:chrome\browser\signin\account_consistency_mode_manager.cc:74] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[6212:36232:1216/221825.658:ERROR:services\on_device_model\ml\gpu_blocklist.cc:118] Unable to get gpu adapter
-[6212:49196:1216/221825.669:ERROR:services\on_device_model\ml\gpu_blocklist.cc:118] Unable to get gpu adapter
+[17652:9608:1217/005226.601:WARNING:chrome\browser\signin\account_consistency_mode_manager.cc:74] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[24652:6516:1217/005236.971:WARNING:net\dns\host_resolver_dns_task.cc:934] Address list empty after RFC3484 sort
+[24652:6516:1217/005236.971:WARNING:net\dns\host_resolver_dns_task.cc:934] Address list empty after RFC3484 sort
+[24652:6516:1217/005236.971:WARNING:net\dns\host_resolver_dns_task.cc:934] Address list empty after RFC3484 sort
+[24652:6516:1217/005236.977:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24652:6516:1217/005236.977:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24652:6516:1217/005236.977:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24652:6516:1217/005236.985:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24652:6516:1217/005236.985:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24652:6516:1217/005236.985:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24652:6516:1217/005236.985:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24652:6516:1217/005236.985:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24652:6516:1217/005236.985:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.l.google.com., errorcode: -105
+[28836:28776:1217/005237.361:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1d10e00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28836:28776:1217/005237.361:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1d11500:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28836:28776:1217/005237.361:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1d11c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28836:28776:1217/005237.361:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1d10e00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28836:28776:1217/005237.361:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1d11500:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28836:28776:1217/005237.361:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1d11c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28836:28776:1217/005237.361:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1d10e00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28836:28776:1217/005237.361:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1d11500:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28836:28776:1217/005237.362:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1d11c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17652:21008:1217/005237.627:WARNING:cef\libcef\browser\browser_info.cc:370] Returning a speculative frame for [7,9]
+[17652:9608:1217/005237.941:WARNING:cef\libcef\browser\browser_info.cc:370] Returning a speculative frame for [9,9]
+[17652:9608:1217/005237.942:WARNING:cef\libcef\browser\browser_info.cc:370] Returning a speculative frame for [9,9]
+[17652:9608:1217/005237.942:WARNING:cef\libcef\browser\browser_info.cc:370] Returning a speculative frame for [9,9]
+[17652:9608:1217/005237.942:WARNING:cef\libcef\browser\browser_info.cc:370] Returning a speculative frame for [9,9]
+[17652:21008:1217/005237.952:WARNING:cef\libcef\browser\browser_info.cc:370] Returning a speculative frame for [9,9]
+[24652:6516:1217/005239.943:WARNING:net\dns\host_resolver_dns_task.cc:934] Address list empty after RFC3484 sort
+[24652:6516:1217/005239.943:WARNING:net\dns\host_resolver_dns_task.cc:934] Address list empty after RFC3484 sort
+[24652:6516:1217/005239.944:WARNING:net\dns\host_resolver_dns_task.cc:934] Address list empty after RFC3484 sort
+[24652:6516:1217/005239.944:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24652:6516:1217/005239.945:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24652:6516:1217/005239.945:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24652:6516:1217/005239.945:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24652:6516:1217/005239.945:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24652:6516:1217/005239.945:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24652:6516:1217/005239.945:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24652:6516:1217/005239.945:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24652:6516:1217/005239.945:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[7552:29324:1217/005239.946:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[2216300:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[7552:29324:1217/005239.946:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[2216a00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[7552:29324:1217/005239.946:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[2217100:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[7552:29324:1217/005239.946:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[2216300:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[7552:29324:1217/005239.946:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[2216a00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[7552:29324:1217/005239.946:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[2217100:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[7552:29324:1217/005239.946:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[2216300:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[7552:29324:1217/005239.946:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[2216a00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[7552:29324:1217/005239.946:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[2217100:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[1996:23248:1217/005527.696:ERROR:services\on_device_model\ml\gpu_blocklist.cc:118] Unable to get gpu adapter
+[1996:19960:1217/005527.698:ERROR:services\on_device_model\ml\gpu_blocklist.cc:118] Unable to get gpu adapter
